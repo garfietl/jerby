@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edwin Ramses Romero Delgadillo | Portafolio & CV Mecatrónica</title>
+  <!-- Tipografías modernas de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Barra de navegación superior fija -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-brand">
+        <span class="brand-dot"></span>
+        <span>Edwin Romero</span>
+      </a>
+      <div class="nav-links">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#metas">Metas</a>
+        <a href="#formacion">Formación</a>
+        <a href="#habilidades">Habilidades</a>
+      </div>
+      <button onclick="window.print()" class="btn-pdf" title="Guardar como PDF">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        <span>CV PDF</span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="contenedor" id="inicio">
+    <!-- Hero / Presentación -->
+    <header class="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <div class="hero-top">
+          <div class="avatar">ER</div>
+          <div class="hero-badges">
+            <span class="badge-live"><span class="pulse"></span> Disponible para proyectos</span>
+            <span class="badge-mono">18 años · Tulancingo, Hgo.</span>
+          </div>
+        </div>
+
+        <h1>Edwin Ramses Romero Delgadillo</h1>
+        <p class="hero-role">Estudiante de Ingeniería Mecatrónica (UPT) · Técnico en Mecatrónica (CBTis No. 179)</p>
+        <p class="hero-desc">
+          Este espacio funciona como mi currículum digital y bitácora de ingeniería. Aquí documento los prototipos funcionales que he desarrollado, mi trayectoria académica, habilidades técnicas y la visión profesional que guía mi formación.
+        </p>
+
+        <!-- Estadísticas rápidas -->
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-value">6 GDL</span>
+            <span class="stat-label">Brazo robótico didáctico</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">24 hrs</span>
+            <span class="stat-label">Desarrollo robot Balloon</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">UPT</span>
+            <span class="stat-label">Ing. Mecatrónica en curso</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Proyectos Realizados -->
+    <section id="proyectos" class="seccion">
+      <div class="seccion-header">
+        <span class="seccion-kicker">01 // PORTAFOLIO & PROTOTIPOS</span>
+        <h2>Proyectos Realizados</h2>
+      </div>
+
+      <div class="proyectos-grid">
+        <article class="proyecto-card">
+          <div class="card-top">
+            <div class="proyecto-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="m16.2 7.8 2.9-2.9"/><path d="M18 12h4"/><path d="m16.2 16.2 2.9 2.9"/><path d="M12 18v4"/><path d="m4.9 19.1 2.9-2.9"/><path d="M2 12h4"/><path d="m4.9 4.9 2.9 2.9"/></svg>
+            </div>
+            <span class="proyecto-etiqueta">Robótica & Manufactura 3D</span>
+          </div>
+
+          <h3>Brazo robótico de 6 grados de libertad (6 GDL)</h3>
+          <p>
+            Diseñado para hacer más dinámica la enseñanza y facilitar la visualización práctica de conceptos teóricos. Su objetivo fue fomentar la práctica directa con equipos disponibles en la escuela —como la impresora 3D, servomotores y placas de control— que normalmente se utilizaban poco.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Impresión 3D</span>
+            <span class="tag">Servomotores</span>
+            <span class="tag">Control</span>
+            <span class="tag">6 GDL</span>
+          </div>
+        </article>
+
+        <article class="proyecto-card">
+          <div class="card-top">
+            <div class="proyecto-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <span class="proyecto-etiqueta">Torneo Universitario · UPT</span>
+          </div>
+
+          <h3>Robot de combate "Balloon"</h3>
+          <p>
+            Participación en el concurso organizado por la Universidad Politécnica de Tulancingo, donde el objetivo es reventar los globos del rival sin perder los propios.
+          </p>
+          <p>
+            Construido en un equipo de 3 personas en tan solo un día: chasis, motores, electrónica y control desde el celular. Logramos <strong>2 victorias en fase de grupos</strong>, incluyendo un triunfo ante el equipo que obtuvo el <strong>tercer lugar en la final</strong>.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Prototipado en 1 día</span>
+            <span class="tag">Control móvil</span>
+            <span class="tag">Electrónica</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Metas Profesionales y Personales -->
+    <section id="metas" class="seccion">
+      <div class="seccion-header">
+        <span class="seccion-kicker">02 // PROYECCIÓN</span>
+        <h2>Metas Profesionales y Personales</h2>
+      </div>
+
+      <div class="metas-grid">
+        <article class="meta-card">
+          <div class="meta-header">
+            <span class="meta-etiqueta">Corto Plazo</span>
+            <span class="meta-sub">Consolidación académica y recursos</span>
+          </div>
+          <p>
+            Concluir mis primeros cuatrimestres de nivel superior manteniendo un buen nivel académico y obtener recursos para seguir creciendo profesionalmente mediante cursos y proyectos paralelos a mis estudios, adquiriendo nuevas herramientas aplicables a mi área.
+          </p>
+          <p>
+            En el plano personal, busco desarrollar estabilidad financiera para financiar futuros cursos y prototipos sin descuidar mis estudios ni mis objetivos.
+          </p>
+        </article>
+
+        <article class="meta-card meta-destacada">
+          <div class="meta-header">
+            <span class="meta-etiqueta">Largo Plazo</span>
+            <span class="meta-sub">Industria, emprendimiento y familia</span>
+          </div>
+          <p>
+            Concluir mi carrera universitaria y trabajar dentro de una empresa de tecnología o del sector automovilístico, para posteriormente desarrollar mi propia empresa de tecnología.
+          </p>
+          <p>
+            Lograr una estabilidad integral donde pueda hacerme cargo de mis padres, de una familia y de mi propio crecimiento personal.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Formación Académica -->
+    <section id="formacion" class="seccion">
+      <div class="seccion-header">
+        <span class="seccion-kicker">03 // TRAYECTORIA</span>
+        <h2>Formación Académica e Idiomas</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-marker active"></div>
+          <div class="timeline-content">
+            <span class="timeline-badge">En curso</span>
+            <h3>Ingeniería Mecatrónica</h3>
+            <p class="timeline-org">Universidad Politécnica de Tulancingo (UPT)</p>
+            <p class="timeline-desc">Formación profesional orientada a automatización, robótica, sistemas embebidos y diseño mecatrónico.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-badge muted">Egresado</span>
+            <h3>Carrera Técnica en Mecatrónica</h3>
+            <p class="timeline-org">CBTis No. 179</p>
+            <p class="timeline-desc">Bases técnicas en electrónica, lectura de diagramas industriales, metrología y prototipado.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-badge muted">Idioma</span>
+            <h3>Estudios del Idioma Inglés</h3>
+            <p class="timeline-org">ICO (Instituto de CompuInglés)</p>
+            <p class="timeline-desc">Formación en el idioma inglés para comprensión técnica, documentación y comunicación.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Habilidades Técnicas y Personales -->
+    <section id="habilidades" class="seccion">
+      <div class="seccion-header">
+        <span class="seccion-kicker">04 // COMPETENCIAS</span>
+        <h2>Habilidades Técnicas y Personales</h2>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-box">
+          <div class="skill-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
+          </div>
+          <h3>Electrónica y Programación</h3>
+          <p>Electrónica básica, armado de circuitos, programación de microcontroladores y desarrollo en Python.</p>
+          <div class="tags">
+            <span class="tag">Electrónica básica</span>
+            <span class="tag">Arduino</span>
+            <span class="tag">ESP32</span>
+            <span class="tag">Python</span>
+          </div>
+        </article>
+
+        <article class="skill-box">
+          <div class="skill-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3>Sistemas, Diagramas y Prototipos</h3>
+          <p>Metrología, lectura de diagramas electrónicos, eléctricos, neumáticos e hidráulicos, y desarrollo de prototipos funcionales.</p>
+          <div class="tags">
+            <span class="tag">Metrología</span>
+            <span class="tag">Diagramas</span>
+            <span class="tag">Neumática e Hidráulica</span>
+          </div>
+        </article>
+
+        <article class="skill-box">
+          <div class="skill-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Habilidades Personales e Idiomas</h3>
+          <p>Capacidad de análisis y resolución de problemas, liderazgo, facilidad para colaborar en equipo y estudios de inglés en ICO.</p>
+          <div class="tags">
+            <span class="tag">Inglés · ICO</span>
+            <span class="tag">Análisis</span>
+            <span class="tag">Liderazgo</span>
+            <span class="tag">Trabajo en equipo</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <p><strong>Edwin Ramses Romero Delgadillo</strong> · Ingeniería Mecatrónica (UPT) · Currículum & Bitácora Digital</p>
+    </footer>
+  </div>
+
+</body>
+</html>
